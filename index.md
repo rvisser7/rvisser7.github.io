@@ -45,6 +45,7 @@ For more information on my background, see my [CV](files/cv_refs.pdf).
 
 ## Preprints
 
+- *Asymptotics for the rectangle and box partition functions* (with Krystian Gajdzica, Maciej Zakarczemny, and Błażej Żmija), November 2026. [[arXiv](https://arxiv.org/abs/2611.37813)]
 - *Explicit Tartakowsky theorem and universality criterion sets over totally real number fields* (with Vitezslav Kala, Siu Hang Man, and Pavlo Yatsyna), November 2026. [[arXiv](https://arxiv.org/abs/2611.21117)]
 - *On integers that are representable as the sum of two units* (with Volker
   Ziegler), August 2026. [[arXiv](https://arxiv.org/abs/2608.15903)]
