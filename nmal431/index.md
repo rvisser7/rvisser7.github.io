@@ -45,7 +45,9 @@ There are three homework sheets in total.  You may hand me your solutions at the
 
 ## Assessment
 
-The assessment for this course is an oral exam, in which you will be asked to prove a theorem from the course. If you would like to take the exam, please [email me](mailto:robin.visser@matfyz.cuni.cz) with a proposed exam date and time. You may do the exam on any day up until 15 September 2027.
+The assessment for this course is an oral exam, in which you will be asked to prove a theorem from the course. If you would like to take the exam, please [email me](mailto:robin.visser@matfyz.cuni.cz) with a proposed exam date and time. You may do the exam on any day up until 31 August 2027.
+
+[List of exam questions]({{ site.nmal431_base }}/exam_questions.pdf)
 
 ## References
 
