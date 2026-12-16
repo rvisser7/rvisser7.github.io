@@ -31,9 +31,8 @@ There will be no teaching on 10 November and 17 November 2026.
 - Sheet 2 (20 October) [[questions]({{ site.nmal431_base }}/ex2.pdf)] [[solutions]({{ site.nmal431_base }}/sol2.pdf)]
 - Sheet 3 (3 November) [[questions]({{ site.nmal431_base }}/ex3.pdf)] [[solutions]({{ site.nmal431_base }}/sol3.pdf)]
 - Sheet 4 (1 December) [[questions]({{ site.nmal431_base }}/ex4.pdf)] [[solutions]({{ site.nmal431_base }}/sol4.pdf)]
-- Sheet 5 (15 December) [[questions]({{ site.nmal431_base }}/ex5.pdf)] {% comment %} [[solutions]({{ site.nmal431_base }}/sol5.pdf)]
-- Sheet 6 [[questions]({{ site.nmal431_base }}/ex6.pdf)]
-{% endcomment %}
+- Sheet 5 (15 December) [[questions]({{ site.nmal431_base }}/ex5.pdf)] [[solutions]({{ site.nmal431_base }}/sol5.pdf)]
+- Sheet 6 (Bonus) [[questions]({{ site.nmal431_base }}/ex6.pdf)]
 
 ## Homework
 
